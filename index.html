@@ -3,152 +3,153 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kim-Duy Vu, MD | Curriculum Vitae</title>
-<meta name="description" content="Curriculum vitae of Kim-Duy Vu, MD, epidemiologist at VinUniversity, Hanoi, Vietnam.">
+<title>Kim-Duy Vu, MD</title>
+<meta name="description" content="Kim-Duy Vu, MD. Epidemiologist, VinUniversity, Hanoi, Vietnam.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root { --ink:#14171f; --muted:#5a6070; --accent:#a51c30; --accent2:#1a3c8c; --line:#e4e6eb; --bg:#f6f5f1; }
+  :root { --ink:#0d0f12; --soft:#5b616b; --faint:#9aa0a8; --rule:#e8e9ec; --accent:#1d4ed8; }
   * { box-sizing:border-box; }
-  html { scroll-behavior:smooth; }
-  body { margin:0; background:var(--bg); color:var(--ink);
-         font-family:"Times New Roman", Times, "Liberation Serif", serif; font-size:17px; line-height:1.5; }
-  .progress { position:fixed; top:0; left:0; height:3px; width:0; background:linear-gradient(90deg,var(--accent),var(--accent2)); z-index:20; }
-  header.hero { position:relative; overflow:hidden; color:#fff; text-align:center; padding:72px 20px 64px;
-         background:linear-gradient(120deg,#5c0f1c,#a51c30,#1a3c8c,#0e2457); background-size:300% 300%; animation:flow 16s ease infinite; }
-  header.hero::before, header.hero::after { content:""; position:absolute; border-radius:50%; filter:blur(2px); opacity:.18; background:#fff; }
-  header.hero::before { width:340px; height:340px; top:-120px; left:-80px; animation:drift 18s ease-in-out infinite alternate; }
-  header.hero::after { width:220px; height:220px; bottom:-90px; right:-40px; animation:drift 14s ease-in-out infinite alternate-reverse; }
-  @keyframes flow { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
-  @keyframes drift { from{transform:translate(0,0)} to{transform:translate(60px,30px)} }
-  .hero h1 { position:relative; font-size:clamp(30px,5vw,46px); letter-spacing:2px; margin:0 0 6px; animation:rise .9s ease both; }
-  .hero .tagline { position:relative; font-size:18px; opacity:.92; margin:0 0 14px; animation:rise .9s .15s ease both; }
-  .hero .contact { position:relative; font-size:15px; margin:0; animation:rise .9s .3s ease both; }
-  .hero a { color:#fff; border-bottom:1px solid rgba(255,255,255,.5); text-decoration:none; }
-  .stats { position:relative; display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin-top:26px; animation:rise .9s .45s ease both; }
-  .stat { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.3); border-radius:12px; padding:10px 18px; min-width:120px; backdrop-filter:blur(4px); }
-  .stat b { display:block; font-size:28px; } .stat span { font-size:13px; letter-spacing:.5px; text-transform:uppercase; opacity:.85; }
-  .btn { position:relative; display:inline-block; margin-top:22px; padding:9px 22px; border-radius:24px; background:#fff; color:var(--accent) !important;
-          font-weight:bold; border:none !important; transition:transform .2s, box-shadow .2s; animation:rise .9s .6s ease both; }
-  .btn:hover { transform:translateY(-2px); box-shadow:0 6px 18px rgba(0,0,0,.25); }
-  @keyframes rise { from{opacity:0; transform:translateY(18px)} to{opacity:1; transform:none} }
-  nav { position:sticky; top:0; z-index:10; background:rgba(246,245,241,.92); backdrop-filter:blur(6px); border-bottom:1px solid var(--line);
-         display:flex; justify-content:center; flex-wrap:wrap; gap:4px 18px; padding:10px 12px; font-size:14px; letter-spacing:.5px; }
-  nav a { color:var(--muted); text-decoration:none; padding:2px 0; border-bottom:2px solid transparent; transition:color .2s, border-color .2s; }
-  nav a:hover, nav a.on { color:var(--accent); border-color:var(--accent); }
-  main { max-width:880px; margin:0 auto; padding:10px 24px 60px; }
-  section { margin-top:38px; }
-  h2 { font-size:20px; letter-spacing:1px; margin:0 0 16px; padding-bottom:6px; position:relative; }
-  h2::after { content:""; position:absolute; left:0; bottom:0; height:2px; width:0; background:linear-gradient(90deg,var(--accent),var(--accent2)); transition:width 1s ease; }
-  section.in h2::after { width:100%; }
-  a { color:var(--accent2); text-decoration:none; } a:hover { text-decoration:underline; }
-  .entry { position:relative; margin:0 0 14px; padding:12px 16px 10px 22px; background:#fff; border-radius:10px; border:1px solid var(--line);
-            transition:transform .25s, box-shadow .25s; }
-  .entry::before { content:""; position:absolute; left:0; top:14px; bottom:14px; width:3px; border-radius:3px; background:linear-gradient(var(--accent),var(--accent2)); }
-  .entry:hover { transform:translateY(-3px); box-shadow:0 10px 24px rgba(20,23,31,.08); }
-  .row { display:flex; justify-content:space-between; gap:16px; }
-  .date { white-space:nowrap; color:var(--accent); font-size:15px; }
-  .org { color:var(--muted); }
-  ul { margin:6px 0 2px; padding-left:20px; } li { margin-bottom:3px; }
-  ol { margin:6px 0 12px; padding-left:34px; } ol li { margin-bottom:9px; transition:background .2s; border-radius:6px; padding:2px 6px; }
-  ol li:hover { background:#fff; }
-  p { margin:6px 0; }
-  .reveal { opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .7s ease; }
-  .reveal.in { opacity:1; transform:none; }
-  footer { text-align:center; color:var(--muted); font-size:13px; padding:30px 0 40px; }
-  @media (max-width:640px) { .row { flex-direction:column; gap:0; } main { padding:0 14px 40px; } }
-  @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none !important; transition:none !important; } .reveal { opacity:1; transform:none; } }
-  @media print { .progress, nav, .btn, .stats { display:none; } header.hero { background:none; color:#000; padding:0; } .hero a { color:#000; }
-     .reveal { opacity:1; transform:none; } .entry { border:none; padding:0 0 6px; } .entry::before { display:none; } }
+  html { scroll-behavior:smooth; scroll-snap-type:y proximity; }
+  body { margin:0; background:#fff; color:var(--ink); font-family:Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+         font-size:15.5px; line-height:1.65; font-weight:400; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; text-decoration:none; background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat; transition:background-size .35s ease; }
+  a:hover { background-size:100% 1px; }
+  .slide { min-height:100vh; scroll-snap-align:start; display:flex; align-items:center; padding:96px 8vw; border-bottom:1px solid var(--rule); position:relative; }
+  .inner { width:100%; max-width:860px; margin:0 auto; }
+  .kicker { font-size:12px; letter-spacing:.22em; text-transform:uppercase; color:var(--faint); margin:0 0 28px; }
+  h1 { font-weight:300; font-size:clamp(44px,8vw,96px); line-height:1.02; letter-spacing:-.035em; margin:0 0 28px; }
+  h1 span { color:var(--faint); }
+  .lead { font-size:clamp(17px,2vw,21px); font-weight:300; color:var(--soft); max-width:640px; margin:0 0 48px; line-height:1.55; }
+  .facts { display:flex; gap:56px; flex-wrap:wrap; margin:0 0 48px; padding-top:28px; border-top:1px solid var(--rule); max-width:640px; }
+  .facts b { display:block; font-size:34px; font-weight:300; letter-spacing:-.02em; }
+  .facts span { font-size:12.5px; color:var(--soft); }
+  .contact { display:flex; flex-wrap:wrap; gap:6px 28px; font-size:14px; color:var(--soft); margin:0 0 20px; }
+  .pdf { display:inline-block; font-size:13px; letter-spacing:.06em; padding:10px 0; border-bottom:1px solid var(--ink); background:none; }
+  .pdf:hover { color:var(--accent); border-color:var(--accent); }
+  .cue { position:absolute; left:50%; bottom:28px; transform:translateX(-50%); font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--faint); background:none; }
+  .cue::after { content:""; display:block; width:1px; height:36px; margin:10px auto 0; background:var(--faint); transform-origin:top; animation:line 2.2s ease-in-out infinite; }
+  @keyframes line { 0%{transform:scaleY(0)} 50%{transform:scaleY(1)} 100%{transform:scaleY(0); transform-origin:bottom} }
+  .head { display:flex; align-items:baseline; gap:24px; margin-bottom:44px; }
+  .num { font-size:12px; letter-spacing:.14em; color:var(--faint); font-variant-numeric:tabular-nums; }
+  h2 { font-weight:300; font-size:clamp(32px,4.4vw,48px); letter-spacing:-.025em; margin:0; }
+  .item { display:grid; grid-template-columns:170px 1fr; gap:28px; padding:22px 0; border-top:1px solid var(--rule); }
+  .when { font-size:13px; color:var(--faint); padding-top:2px; font-variant-numeric:tabular-nums; }
+  h3 { font-size:16px; font-weight:500; margin:0 0 2px; letter-spacing:-.005em; }
+  .org { margin:0; color:var(--soft); font-size:14.5px; } .org em { font-style:normal; }
+  .what p { margin:0; }
+  ul { margin:12px 0 0; padding:0; list-style:none; }
+  ul li { position:relative; padding-left:18px; margin-bottom:6px; color:#2b2f36; font-size:14.5px; }
+  ul li::before { content:""; position:absolute; left:0; top:.8em; width:8px; height:1px; background:var(--faint); }
+  h4 { font-size:12px; font-weight:500; letter-spacing:.16em; text-transform:uppercase; color:var(--soft); margin:36px 0 8px; }
+  .note { font-size:13px; color:var(--faint); margin:0 0 8px; }
+  ol.pubs { margin:0; padding:0; list-style:none; counter-reset:p; }
+  ol.pubs li { display:grid; grid-template-columns:48px 1fr; padding:14px 0; border-top:1px solid var(--rule); font-size:14.5px; color:#2b2f36; }
+  ol.pubs li::before { content:attr(data-n); color:var(--faint); font-size:12px; padding-top:3px; font-variant-numeric:tabular-nums; }
+  ol.pubs li strong { font-weight:600; color:var(--ink); }
+  ol.pubs li em { color:var(--ink); }
+  .dots { position:fixed; right:28px; top:50%; transform:translateY(-50%); display:flex; flex-direction:column; gap:14px; z-index:5; }
+  .dots a { width:7px; height:7px; border-radius:50%; background:#d3d5da; position:relative; transition:background .3s, transform .3s; }
+  .dots a:hover { background-size:0; }
+  .dots a.on { background:var(--ink); transform:scale(1.35); }
+  .dots a::after { content:attr(data-label); position:absolute; right:20px; top:50%; transform:translate(6px,-50%); white-space:nowrap; font-size:11.5px; letter-spacing:.04em; color:var(--soft); opacity:0; transition:opacity .25s, transform .25s; pointer-events:none; }
+  .dots a:hover::after, .dots a.on::after { opacity:1; transform:translate(0,-50%); }
+  .fx { opacity:0; transform:translateY(14px); transition:opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+  .fx.in { opacity:1; transform:none; }
+  footer { padding:40px 8vw; font-size:12px; color:var(--faint); text-align:center; }
+  @media (max-width:760px) { .slide { padding:72px 24px; } .item { grid-template-columns:1fr; gap:4px; } .dots, .cue { display:none; } .facts { gap:28px; } }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .fx { opacity:1; transform:none; transition:none; } .cue::after { animation:none; } }
+  @media print { .dots, .cue, .pdf { display:none; } .slide { min-height:0; padding:24px 0; } .fx { opacity:1; transform:none; } }
 </style>
 </head>
 <body>
-<div class="progress"></div>
-<header class="hero">
-<h1>KIM-DUY VU, MD</h1>
-<p class="tagline">Epidemiologist &middot; VinUniversity, Hanoi &middot; GBD Collaborator</p>
-<p class="contact">vukimduy99@gmail.com | +84 967 068 055 | Hanoi, Vietnam<br>ORCID <a href="https://orcid.org/0000-0003-2376-8621" target="_blank" rel="noopener">0000-0003-2376-8621</a> | <a href="https://www.linkedin.com/in/kimduyvu2406/" target="_blank" rel="noopener">linkedin.com/in/kimduyvu2406</a></p>
-<div class="stats">
-  <div class="stat"><b data-count="18">0</b><span>Publications</span></div>
-  <div class="stat"><b data-count="8">0</b><span>International</span></div>
-  <div class="stat"><b data-count="18">0</b><span>Provinces supported</span></div>
-</div>
-<a class="btn" href="CV_KimDuyVu.pdf" download>Download CV (PDF)</a>
-</header>
-<nav><a href="#education">Education</a><a href="#experience">Experience</a><a href="#honors-and-awards">Honors</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#technology-and-language-skills">Skills</a><a href="#professional-associations">Associations</a><a href="#references">References</a></nav>
-<main>
-<section id="education" class="reveal"><h2>EDUCATION</h2>
-<div class="entry reveal"><div class="row"><strong>Doctor of Medicine (MD), Preventive Medicine</strong><span class="date">December 2023</span></div><div class="org"><em>Hanoi Medical University, Hanoi, Vietnam</em></div></div>
-<div class="entry reveal"><div class="row"><strong>Field Epidemiology Training Program (FETP), Basic Course SC47</strong><span class="date">2026</span></div><div class="org"><em>National Institute of Hygiene and Epidemiology, Hanoi, Vietnam</em></div></div>
-<div class="entry reveal"><div class="row"><strong>Good Clinical Practice for Biomedical Researchers and Research Staff</strong><span class="date">April 2023</span></div><div class="org"><em>University of California, Los Angeles (UCLA), online</em></div></div>
+<nav class="dots" aria-label="Sections"><a href="#top" data-label="Home"></a><a href="#education" data-label="Education"></a><a href="#experience" data-label="Experience"></a><a href="#honors-and-awards" data-label="Honors"></a><a href="#research" data-label="Research"></a><a href="#publications" data-label="Publications"></a><a href="#technology-and-language-skills" data-label="Skills"></a><a href="#professional-associations" data-label="Affiliations"></a><a href="#references" data-label="References"></a></nav>
+<section class="slide hero" id="top">
+  <div class="inner">
+    <p class="kicker fx">Curriculum Vitae</p>
+    <h1 class="fx">Kim-Duy Vu<span>, MD</span></h1>
+    <p class="lead fx">Epidemiologist working on the population burden of chronic disease, cancer and HIV.<br>College of Health Sciences, VinUniversity &middot; Hanoi, Vietnam</p>
+    <div class="facts fx">
+      <div><b data-count="18">18</b><span>peer-reviewed articles</span></div>
+      <div><b data-count="8">8</b><span>international journals</span></div>
+      <div><b>GBD</b><span>collaborator since 2026</span></div>
+    </div>
+    <p class="contact fx"><a href="mailto:vukimduy99@gmail.com">vukimduy99@gmail.com</a><span>+84 967 068 055</span><span>ORCID <a href="https://orcid.org/0000-0003-2376-8621" target="_blank" rel="noopener">0000-0003-2376-8621</a> | <a href="https://www.linkedin.com/in/kimduyvu2406/" target="_blank" rel="noopener">linkedin.com/in/kimduyvu2406</a></span></p>
+    <p class="fx"><a class="pdf" href="CV_KimDuyVu.pdf" download>Download PDF &darr;</a></p>
+  </div>
+  <a class="cue" href="#education" aria-label="Next">Scroll</a>
 </section>
-<section id="experience" class="reveal"><h2>EXPERIENCE</h2>
-<div class="entry reveal"><div class="row"><strong>Research Assistant, Lab of Dr. Pham Thanh Tung</strong><span class="date">October 2026 – present</span></div><div class="org"><em>Health, Environment, and Life Exposome Lab, College of Health Sciences, VinUniversity, Hanoi, Vietnam</em></div><ul><li>Lead protocol development and analysis for a multi-country study of healthy lifestyle prevalence and the population attributable fraction (PAF) of chronic disease, using WHO STEPS data from 67+ countries and relative risks from the Nurses' Health Studies and Health Professionals Follow-up Study</li><li>Estimate air pollution-attributable burden of noncommunicable diseases by linking WHO STEPS surveys with exposure data (VinAir)</li><li>Design driver selection and spatial coverage analysis for MotoAir Vietnam, a personal PM2.5 exposure study of ride-hailing motorbike drivers using wearable sensors, GPS and smart bands</li><li>Contribute to the IRONMAN Vietnam prostate cancer report with GBD 2023, GLOBOCAN and hospital registry data; collaborate with Prof. Lorelei Mucci, Harvard T.H. Chan School of Public Health</li></ul></div>
-<div class="entry reveal"><div class="row"><strong>Collaborator, Global Burden of Disease (GBD) Study</strong><span class="date">March 2026 – present</span></div><div class="org"><em>Institute for Health Metrics and Evaluation (IHME), University of Washington, Seattle, WA (remote)</em></div><ul><li>Contribute Vietnam-specific expertise on data sources and review GBD estimates and collaborative manuscripts as a member of the GBD Collaborator Network</li></ul></div>
-<div class="entry reveal"><div class="row"><strong>Epidemiologist, Surveillance Officer</strong><span class="date">March 2025 – September 2026</span></div><div class="org"><em>HIV/AIDS Department, National Institute of Hygiene and Epidemiology (NIHE), Hanoi, Vietnam</em></div><ul><li>Served as technical lead for HIV indicator calculation tools and data quality checks under a PEPFAR/US CDC cooperative agreement covering 18 northern provinces</li><li>Evaluated three commune-level HIV outbreak alert criteria on monthly case data (2022–2026) from about 1,600 communes and compared cluster detection algorithms</li><li>Aligned 26 national HIV monitoring indicators with UNAIDS GAM 2026 and PEPFAR MER; built an R Shiny application to monitor routine report data quality</li><li>Trained provincial and commune staff in data validation and quality assurance for national HIV reporting (HIV-INFO 4.0, TT05/TT07)</li></ul></div>
-<div class="entry reveal"><div class="row"><strong>Research Assistant</strong><span class="date">August 2023 – February 2025</span></div><div class="org"><em>Center of Training and Research Management, NIHE, Hanoi, Vietnam</em></div><ul><li>Wrote the funded proposal on immune responses to HPV vaccination in Vietnamese women (VINIF.2023.DA174)</li><li>Developed the protocol, field plan and intervention tools for a blood pressure self-monitoring pilot among people living with HIV (Hanoi University of Public Health and New York University; NIH D43TW012279)</li><li>Analyzed data and drafted manuscripts for the UCLA-led project Strengthening Addiction Care Continuum through Community Consortium in Vietnam</li><li>Conducted screening, risk-of-bias assessment, data extraction and meta-analysis for systematic reviews</li></ul></div>
-<div class="entry reveal"><div class="row"><strong>Research Assistant</strong><span class="date">June 2020 – August 2021</span></div><div class="org"><em>Department of Research Methods and Biomedical Statistics, Hanoi Medical University, Hanoi, Vietnam</em></div><ul><li>Developed course materials and assisted teaching in research methods courses</li><li>Built and maintained the department website and the influenza information site influenza.info.vn</li></ul></div>
-<div class="entry reveal"><div class="row"><strong>Data Manager</strong><span class="date">January 2019 – March 2020</span></div><div class="org"><em>Department of Nutrition and Food Safety, Hanoi Medical University, Hanoi, Vietnam</em></div><ul><li>Coordinated data collection at 36 preschools in three districts of Hanoi for a doctoral study of childhood obesity; built EpiData entry forms and cleaned data</li></ul></div>
-<div class="entry reveal"><div class="row"><strong>Data Collector</strong><span class="date">June – August 2018</span></div><div class="org"><em>Department of Community Nutrition, National Institute of Nutrition, Hanoi, Vietnam</em></div><ul><li>Conducted 24-hour dietary recalls and anthropometric measurements for a food systems baseline assessment with the International Center for Tropical Agriculture (CIAT)</li></ul></div>
+<section class="slide" id="education">
+  <div class="inner">
+    <header class="head fx"><span class="num">02 / 09</span><h2>Education</h2></header>
+    <div class="item fx"><div class="when">December 2023</div><div class="what"><h3>Doctor of Medicine (MD), Preventive Medicine</h3><p class="org">Hanoi Medical University, Hanoi, Vietnam</p></div></div><div class="item fx"><div class="when">2026</div><div class="what"><h3>Field Epidemiology Training Program (FETP), Basic Course SC47</h3><p class="org">National Institute of Hygiene and Epidemiology, Hanoi, Vietnam</p></div></div><div class="item fx"><div class="when">April 2023</div><div class="what"><h3>Good Clinical Practice for Biomedical Researchers and Research Staff</h3><p class="org">University of California, Los Angeles (UCLA), online</p></div></div>
+  </div>
 </section>
-<section id="honors-and-awards" class="reveal"><h2>HONORS AND AWARDS</h2>
-<div class="entry reveal"><div class="row"><strong>First Prize, 8th Scientific Conference in English for Medical Students</strong><span class="date">January 2022</span></div><div class="org"><em>Hanoi Medical University, Hanoi, Vietnam</em></div></div>
-<div class="entry reveal"><div class="row"><strong>Third Prize, 9th Hackathon Scientific Research Competition</strong><span class="date">August 2022</span></div><div class="org"><em>Vietnam Science Summer School, Quy Nhon, Vietnam</em></div></div>
-<div class="entry reveal"><div class="row"><strong>Scholarship, 9th Vietnam Science Summer School</strong><span class="date">August 2022</span></div><div class="org"><em>International Center for Interdisciplinary Science Education, Quy Nhon, Vietnam</em></div></div>
-<div class="entry reveal"><div class="row"><strong>Certificate of Merit for Outstanding Contribution to COVID-19 Control</strong><span class="date">November 2021</span></div><div class="org"><em>Rector, Hanoi Medical University, Hanoi, Vietnam</em></div></div>
-<div class="entry reveal"><div class="row"><strong>Certificate of Merit for Outstanding Contribution to COVID-19 Control</strong><span class="date">August 2021</span></div><div class="org"><em>Minister of Health, Hanoi, Vietnam</em></div></div>
-<div class="entry reveal"><div class="row"><strong>Second Prize, 7th Scientific Conference in English for Medical Students</strong><span class="date">January 2021</span></div><div class="org"><em>Hanoi Medical University, Hanoi, Vietnam</em></div></div>
+<section class="slide" id="experience">
+  <div class="inner">
+    <header class="head fx"><span class="num">03 / 09</span><h2>Experience</h2></header>
+    <div class="item fx"><div class="when">October 2026 – present</div><div class="what"><h3>Research Assistant, Lab of Dr. Pham Thanh Tung</h3><p class="org">Health, Environment, and Life Exposome Lab, College of Health Sciences, VinUniversity, Hanoi, Vietnam</p><ul><li>Lead protocol development and analysis for a multi-country study of healthy lifestyle prevalence and the population attributable fraction (PAF) of chronic disease, using WHO STEPS data from 67+ countries and relative risks from the Nurses' Health Studies and Health Professionals Follow-up Study</li><li>Estimate air pollution-attributable burden of noncommunicable diseases by linking WHO STEPS surveys with exposure data (VinAir)</li><li>Design driver selection and spatial coverage analysis for MotoAir Vietnam, a personal PM2.5 exposure study of ride-hailing motorbike drivers using wearable sensors, GPS and smart bands</li><li>Contribute to the IRONMAN Vietnam prostate cancer report with GBD 2023, GLOBOCAN and hospital registry data; collaborate with Prof. Lorelei Mucci, Harvard T.H. Chan School of Public Health</li></ul></div></div><div class="item fx"><div class="when">March 2026 – present</div><div class="what"><h3>Collaborator, Global Burden of Disease (GBD) Study</h3><p class="org">Institute for Health Metrics and Evaluation (IHME), University of Washington, Seattle, WA (remote)</p><ul><li>Contribute Vietnam-specific expertise on data sources and review GBD estimates and collaborative manuscripts as a member of the GBD Collaborator Network</li></ul></div></div><div class="item fx"><div class="when">March 2025 – September 2026</div><div class="what"><h3>Epidemiologist, Surveillance Officer</h3><p class="org">HIV/AIDS Department, National Institute of Hygiene and Epidemiology (NIHE), Hanoi, Vietnam</p><ul><li>Served as technical lead for HIV indicator calculation tools and data quality checks under a PEPFAR/US CDC cooperative agreement covering 18 northern provinces</li><li>Evaluated three commune-level HIV outbreak alert criteria on monthly case data (2022–2026) from about 1,600 communes and compared cluster detection algorithms</li><li>Aligned 26 national HIV monitoring indicators with UNAIDS GAM 2026 and PEPFAR MER; built an R Shiny application to monitor routine report data quality</li><li>Trained provincial and commune staff in data validation and quality assurance for national HIV reporting (HIV-INFO 4.0, TT05/TT07)</li></ul></div></div><div class="item fx"><div class="when">August 2023 – February 2025</div><div class="what"><h3>Research Assistant</h3><p class="org">Center of Training and Research Management, NIHE, Hanoi, Vietnam</p><ul><li>Wrote the funded proposal on immune responses to HPV vaccination in Vietnamese women (VINIF.2023.DA174)</li><li>Developed the protocol, field plan and intervention tools for a blood pressure self-monitoring pilot among people living with HIV (Hanoi University of Public Health and New York University; NIH D43TW012279)</li><li>Analyzed data and drafted manuscripts for the UCLA-led project Strengthening Addiction Care Continuum through Community Consortium in Vietnam</li><li>Conducted screening, risk-of-bias assessment, data extraction and meta-analysis for systematic reviews</li></ul></div></div><div class="item fx"><div class="when">June 2020 – August 2021</div><div class="what"><h3>Research Assistant</h3><p class="org">Department of Research Methods and Biomedical Statistics, Hanoi Medical University, Hanoi, Vietnam</p><ul><li>Developed course materials and assisted teaching in research methods courses</li><li>Built and maintained the department website and the influenza information site influenza.info.vn</li></ul></div></div><div class="item fx"><div class="when">January 2019 – March 2020</div><div class="what"><h3>Data Manager</h3><p class="org">Department of Nutrition and Food Safety, Hanoi Medical University, Hanoi, Vietnam</p><ul><li>Coordinated data collection at 36 preschools in three districts of Hanoi for a doctoral study of childhood obesity; built EpiData entry forms and cleaned data</li></ul></div></div><div class="item fx"><div class="when">June – August 2018</div><div class="what"><h3>Data Collector</h3><p class="org">Department of Community Nutrition, National Institute of Nutrition, Hanoi, Vietnam</p><ul><li>Conducted 24-hour dietary recalls and anthropometric measurements for a food systems baseline assessment with the International Center for Tropical Agriculture (CIAT)</li></ul></div></div>
+  </div>
 </section>
-<section id="research" class="reveal"><h2>RESEARCH</h2>
-<div class="entry reveal"><div class="row"><strong>Healthy Lifestyle Prevalence and Attributable Burden of Chronic Disease in 67+ Countries</strong><span class="date">2026 – present</span></div><div class="org"><em>VinUniversity, Hanoi; PI: Pham Thanh Tung, MD, PhD; in collaboration with Harvard T.H. Chan School of Public Health</em></div><ul><li>Protocol lead and data analyst; harmonize healthy lifestyle definitions across WHO STEPS surveys and estimate PAFs from cohort-based relative risks and GBD case counts</li></ul></div>
-<div class="entry reveal"><div class="row"><strong>VinAir: Air Pollution and Noncommunicable Disease Burden in Vietnam</strong><span class="date">2026 – present</span></div><div class="org"><em>VinUniversity, Hanoi; PI: Pham Thanh Tung, MD, PhD</em></div><ul><li>Data analyst; estimate PAFs for ambient air pollution and model associations between exposure and NCD outcomes in STEPS data</li></ul></div>
-<div class="entry reveal"><div class="row"><strong>MotoAir Vietnam: Personal PM2.5 Exposure among Motorbike Drivers</strong><span class="date">2026 – present</span></div><div class="org"><em>VinUniversity, Hanoi; PI: Pham Thanh Tung, MD, PhD</em></div><ul><li>Study coordinator; own spatial coverage and driver-selection analysis for Hanoi Ring Roads 1–3 and data management SOPs</li></ul></div>
-<div class="entry reveal"><div class="row"><strong>Commune-Level HIV Outbreak Alert Criteria and Cluster Detection</strong><span class="date">2025 – 2026</span></div><div class="org"><em>NIHE, Hanoi; funded by PEPFAR/US CDC</em></div><ul><li>Lead analyst; compared alert thresholds and detection algorithms on routine case data from 18 northern provinces</li></ul></div>
+<section class="slide" id="honors-and-awards">
+  <div class="inner">
+    <header class="head fx"><span class="num">04 / 09</span><h2>Honors</h2></header>
+    <div class="item fx"><div class="when">January 2022</div><div class="what"><h3>First Prize, 8th Scientific Conference in English for Medical Students</h3><p class="org">Hanoi Medical University, Hanoi, Vietnam</p></div></div><div class="item fx"><div class="when">August 2022</div><div class="what"><h3>Third Prize, 9th Hackathon Scientific Research Competition</h3><p class="org">Vietnam Science Summer School, Quy Nhon, Vietnam</p></div></div><div class="item fx"><div class="when">August 2022</div><div class="what"><h3>Scholarship, 9th Vietnam Science Summer School</h3><p class="org">International Center for Interdisciplinary Science Education, Quy Nhon, Vietnam</p></div></div><div class="item fx"><div class="when">November 2021</div><div class="what"><h3>Certificate of Merit for Outstanding Contribution to COVID-19 Control</h3><p class="org">Rector, Hanoi Medical University, Hanoi, Vietnam</p></div></div><div class="item fx"><div class="when">August 2021</div><div class="what"><h3>Certificate of Merit for Outstanding Contribution to COVID-19 Control</h3><p class="org">Minister of Health, Hanoi, Vietnam</p></div></div><div class="item fx"><div class="when">January 2021</div><div class="what"><h3>Second Prize, 7th Scientific Conference in English for Medical Students</h3><p class="org">Hanoi Medical University, Hanoi, Vietnam</p></div></div>
+  </div>
 </section>
-<section id="publications" class="reveal"><h2>PUBLICATIONS</h2>
-<p><em>&#42; Corresponding author</em></p>
-<p><strong>Peer-reviewed articles, international journals</strong></p>
-<ol start="1"><li class="reveal">Do MT, Nguyen TT, <strong>Vu KD</strong>, Tran HTT. "Changes in resilient coping and quality of life following a community-based group intervention for depression: a single-arm mixed-methods study in Vietnam." <em>Journal of Behavioral and Cognitive Therapy</em>, 2027; 37(2): 100648.</li><li class="reveal">Do MT, Doan T, Pham M, Nguyen B, Hong NND, <strong>Vu KD</strong>. "Prevalence and associated factors of suicidal ideation, plans, and attempts among LGBTQ+ individuals: a cross-sectional study in Vietnam." <em>PLoS One</em>, August 2026; 21(8): e0357123.</li><li class="reveal">Le AT, Pham HT, <strong>Vu KD</strong>, Khuy CM, Lien THM, Duyen PTT, Le HHTC, Hung TM, Phung D, Nam VS. "Seroprevalence of dengue virus infection in people residing in Vietnam: a systematic review and meta-analysis." <em>Public Health</em>, July 2026; 256: 106300.</li><li class="reveal">Nguyen TBV, <strong>Vu KD&#42;</strong>, Cu LTN, Ngoc MHN, Ho HD. "Socioeconomic inequalities in cervical cancer screening practices in Vietnam: a decomposition analysis." <em>BMC Public Health</em>, April 2025; 25(1): 1253.</li><li class="reveal">Le AT, Pham LQ, Tong KT, Bui HTM, Nguyen PHT, <strong>Vu KD</strong>, Tran MLH, Pham DTT, Phan HT, Le GM, Bartels SM, Rutstein SE. "Facilitators and barriers to HIV pre-exposure prophylaxis adherence and retention among young men who have sex with men: a meta-ethnographic scoping review." <em>AIDS and Behavior</em>, April 2025; 29(4): 1075–1088.</li><li class="reveal">Nguyen TNA, Nguyen NH, <strong>Vu KD</strong>, Cu LTN. "Short-term effects of Kinesiotaping combined with a rehabilitation program for rotator cuff-related shoulder pain: a randomized, assessor-blinded clinical trial." <em>Journal of Manual &amp; Manipulative Therapy</em>, April 2025; 33(2): 112–121.</li><li class="reveal">Dai NV, Son PDH, Tu VN, Anh NV, May NT, <strong>Vu KD</strong>, Quang NVD, Nguyen TC, Vinh VH, Uoc NH. "Comparison of in-hospital outcomes of surgical stabilization of rib fractures with nonsurgical management: a multicenter, prospective cohort study." <em>Acta Informatica Medica</em>, 2023; 31(4): 275.</li><li class="reveal">Nguyen TM, Le VT, Nguyen HU, Pham HL, Phung HD, Vu NT, Nguyen VA, Do NK, <strong>Vu KD</strong>, Vo HL, Doan QH. "An initial 5-year single-center experience of 365 patients undergoing video-assisted thoracoscopic surgery for the Nuss procedure for pectus excavatum in a resource-scarce setting." <em>Frontiers in Surgery</em>, June 2021; 8: 693562.</li></ol>
-<p><strong>Peer-reviewed articles, Vietnamese national journals</strong> (published in Vietnamese with English abstracts)</p>
-<ol start="9"><li class="reveal">Nguyen TTD, Ta VT, Pham TTD, <strong>Vu KD</strong>, Lai TM, Nguyen TQ, Dao TMH, Dao VD. "Effectiveness of an intervention to improve health workers' satisfaction with health insurance services at commune health stations, Mai Chau district, Hoa Binh province, 2018–2019." <em>Vietnam Journal of Preventive Medicine</em>, 2024; 34(5): 130–137.</li><li class="reveal">Duong TH, Nguyen SH, Chu TT, Nguyen TMT, Tran TKA, Hoang TN, <strong>Vu KD</strong>, Bui TT. "Pre-exposure prophylaxis adherence and related factors among men who have sex with men in Nghe An, 2022." <em>Vietnam Journal of Preventive Medicine</em>, 2023; 33(3): 123–130.</li><li class="reveal">Le TDT, Tran DQ, Le AT, <strong>Vu KD</strong>. "Effectiveness of a health education intervention in increasing knowledge of hepatitis B virus infection among Khmer people in Tra Vinh province." <em>Vietnam Journal of Preventive Medicine</em>, 2023; 33(5): 85–94.</li><li class="reveal">Ha TCV, Tran HML, Bui TT, <strong>Vu KD</strong>, Vu SN. "Effectiveness of interventions to improve counselling skills of commune health workers in increasing utilization of HIV and drug services in four northern provinces, 2018–2019." <em>Vietnam Journal of Preventive Medicine</em>, 2023; 33(1): 86–93.</li><li class="reveal">Le DB, <strong>Vu KD</strong>, Duong TTT, Nguyen HG, Ngo TK. "Percutaneous nephrolithotomy practice in Vietnam: a systematic scoping review." <em>Vietnam Medical Journal</em>, 2022; 515(1).</li><li class="reveal">Nguyen QD, Duong TTT, Nguyen HG, <strong>Vu KD</strong>, Nguyen TT, Le TTX, Nguyen NA, Pham TQ, Ta TKN, Nguyen TQ, Nguyen TLH. "Health of staff at centers for disease control in four provinces of Vietnam." <em>Vietnam Medical Journal</em>, 2022; 519(2): 206–210.</li><li class="reveal">Phan NH, <strong>Vu KD</strong>, Tran HML, Bui TT, Le AT. "Stress disorder and related factors among high school students in Hanoi during COVID-19 isolation." <em>Vietnam Medical Journal</em>, 2022; 519(2): 343–349.</li><li class="reveal">Do NK, Vu TT, <strong>Vu KD</strong>, Nguyen TTL, Le TTD, Le TT, Tran QB, Le TH. "Relationship between maternal care and overweight and obesity among children in Dong Anh district, Hanoi." <em>Vietnam Medical Journal</em>, 2020; 490(2): 4–7.</li><li class="reveal">Do NK, Vu TT, <strong>Vu KD</strong>, Trinh TMD, Tran QB. "Overweight, obesity and associated home factors among preschool children in Dong Anh district, Hanoi, 2019." <em>Vietnam Journal of Preventive Medicine</em>, 2020; 30(1): 88–94.</li><li class="reveal">Do NK, Vu TT, Trinh TMD, <strong>Vu KD</strong>, Nguyen TTL, Le TT, Tran QB, Le TH. "Nutritional care practices in the first 1,000 days and obesity among preschool children in Hoang Mai, Hanoi." <em>Journal of Medical Research (Tap chi Nghien cuu Y hoc)</em>, 2020; 126(2).</li></ol>
+<section class="slide" id="research">
+  <div class="inner">
+    <header class="head fx"><span class="num">05 / 09</span><h2>Research</h2></header>
+    <div class="item fx"><div class="when">2026 – present</div><div class="what"><h3>Healthy Lifestyle Prevalence and Attributable Burden of Chronic Disease in 67+ Countries</h3><p class="org">VinUniversity, Hanoi; PI: Pham Thanh Tung, MD, PhD; in collaboration with Harvard T.H. Chan School of Public Health</p><ul><li>Protocol lead and data analyst; harmonize healthy lifestyle definitions across WHO STEPS surveys and estimate PAFs from cohort-based relative risks and GBD case counts</li></ul></div></div><div class="item fx"><div class="when">2026 – present</div><div class="what"><h3>VinAir: Air Pollution and Noncommunicable Disease Burden in Vietnam</h3><p class="org">VinUniversity, Hanoi; PI: Pham Thanh Tung, MD, PhD</p><ul><li>Data analyst; estimate PAFs for ambient air pollution and model associations between exposure and NCD outcomes in STEPS data</li></ul></div></div><div class="item fx"><div class="when">2026 – present</div><div class="what"><h3>MotoAir Vietnam: Personal PM2.5 Exposure among Motorbike Drivers</h3><p class="org">VinUniversity, Hanoi; PI: Pham Thanh Tung, MD, PhD</p><ul><li>Study coordinator; own spatial coverage and driver-selection analysis for Hanoi Ring Roads 1–3 and data management SOPs</li></ul></div></div><div class="item fx"><div class="when">2025 – 2026</div><div class="what"><h3>Commune-Level HIV Outbreak Alert Criteria and Cluster Detection</h3><p class="org">NIHE, Hanoi; funded by PEPFAR/US CDC</p><ul><li>Lead analyst; compared alert thresholds and detection algorithms on routine case data from 18 northern provinces</li></ul></div></div>
+  </div>
 </section>
-<section id="technology-and-language-skills" class="reveal"><h2>TECHNOLOGY AND LANGUAGE SKILLS</h2>
-<p><strong>Statistical software:</strong> R (tidyverse, survey, ggplot2, Shiny), Stata, Python, SPSS</p>
-<p><strong>Methods:</strong> population attributable fraction, survey-weighted analysis, multilevel models, propensity score matching, systematic review and meta-analysis, outbreak and cluster detection</p>
-<p><strong>Data systems:</strong> REDCap, KoboToolbox, EpiData; HIV-INFO 4.0; UNAIDS GAM and PEPFAR MER indicator frameworks</p>
-<p><strong>Languages:</strong> Vietnamese (native); English (professional working proficiency)</p>
+<section class="slide" id="publications">
+  <div class="inner">
+    <header class="head fx"><span class="num">06 / 09</span><h2>Publications</h2></header>
+    <p class="note fx"><em>&#42; Corresponding author</em></p><h4 class="fx">Peer-reviewed articles, international journals</h4><ol class="pubs" start="1"><li class="fx" data-n="01"><span>Do MT, Nguyen TT, <strong>Vu KD</strong>, Tran HTT. "Changes in resilient coping and quality of life following a community-based group intervention for depression: a single-arm mixed-methods study in Vietnam." <em>Journal of Behavioral and Cognitive Therapy</em>, 2027; 37(2): 100648.</span></li><li class="fx" data-n="02"><span>Do MT, Doan T, Pham M, Nguyen B, Hong NND, <strong>Vu KD</strong>. "Prevalence and associated factors of suicidal ideation, plans, and attempts among LGBTQ+ individuals: a cross-sectional study in Vietnam." <em>PLoS One</em>, August 2026; 21(8): e0357123.</span></li><li class="fx" data-n="03"><span>Le AT, Pham HT, <strong>Vu KD</strong>, Khuy CM, Lien THM, Duyen PTT, Le HHTC, Hung TM, Phung D, Nam VS. "Seroprevalence of dengue virus infection in people residing in Vietnam: a systematic review and meta-analysis." <em>Public Health</em>, July 2026; 256: 106300.</span></li><li class="fx" data-n="04"><span>Nguyen TBV, <strong>Vu KD&#42;</strong>, Cu LTN, Ngoc MHN, Ho HD. "Socioeconomic inequalities in cervical cancer screening practices in Vietnam: a decomposition analysis." <em>BMC Public Health</em>, April 2025; 25(1): 1253.</span></li><li class="fx" data-n="05"><span>Le AT, Pham LQ, Tong KT, Bui HTM, Nguyen PHT, <strong>Vu KD</strong>, Tran MLH, Pham DTT, Phan HT, Le GM, Bartels SM, Rutstein SE. "Facilitators and barriers to HIV pre-exposure prophylaxis adherence and retention among young men who have sex with men: a meta-ethnographic scoping review." <em>AIDS and Behavior</em>, April 2025; 29(4): 1075–1088.</span></li><li class="fx" data-n="06"><span>Nguyen TNA, Nguyen NH, <strong>Vu KD</strong>, Cu LTN. "Short-term effects of Kinesiotaping combined with a rehabilitation program for rotator cuff-related shoulder pain: a randomized, assessor-blinded clinical trial." <em>Journal of Manual &amp; Manipulative Therapy</em>, April 2025; 33(2): 112–121.</span></li><li class="fx" data-n="07"><span>Dai NV, Son PDH, Tu VN, Anh NV, May NT, <strong>Vu KD</strong>, Quang NVD, Nguyen TC, Vinh VH, Uoc NH. "Comparison of in-hospital outcomes of surgical stabilization of rib fractures with nonsurgical management: a multicenter, prospective cohort study." <em>Acta Informatica Medica</em>, 2023; 31(4): 275.</span></li><li class="fx" data-n="08"><span>Nguyen TM, Le VT, Nguyen HU, Pham HL, Phung HD, Vu NT, Nguyen VA, Do NK, <strong>Vu KD</strong>, Vo HL, Doan QH. "An initial 5-year single-center experience of 365 patients undergoing video-assisted thoracoscopic surgery for the Nuss procedure for pectus excavatum in a resource-scarce setting." <em>Frontiers in Surgery</em>, June 2021; 8: 693562.</span></li></ol><h4 class="fx">Peer-reviewed articles, Vietnamese national journals** (published in Vietnamese with English abstracts)</h4><ol class="pubs" start="9"><li class="fx" data-n="09"><span>Nguyen TTD, Ta VT, Pham TTD, <strong>Vu KD</strong>, Lai TM, Nguyen TQ, Dao TMH, Dao VD. "Effectiveness of an intervention to improve health workers' satisfaction with health insurance services at commune health stations, Mai Chau district, Hoa Binh province, 2018–2019." <em>Vietnam Journal of Preventive Medicine</em>, 2024; 34(5): 130–137.</span></li><li class="fx" data-n="10"><span>Duong TH, Nguyen SH, Chu TT, Nguyen TMT, Tran TKA, Hoang TN, <strong>Vu KD</strong>, Bui TT. "Pre-exposure prophylaxis adherence and related factors among men who have sex with men in Nghe An, 2022." <em>Vietnam Journal of Preventive Medicine</em>, 2023; 33(3): 123–130.</span></li><li class="fx" data-n="11"><span>Le TDT, Tran DQ, Le AT, <strong>Vu KD</strong>. "Effectiveness of a health education intervention in increasing knowledge of hepatitis B virus infection among Khmer people in Tra Vinh province." <em>Vietnam Journal of Preventive Medicine</em>, 2023; 33(5): 85–94.</span></li><li class="fx" data-n="12"><span>Ha TCV, Tran HML, Bui TT, <strong>Vu KD</strong>, Vu SN. "Effectiveness of interventions to improve counselling skills of commune health workers in increasing utilization of HIV and drug services in four northern provinces, 2018–2019." <em>Vietnam Journal of Preventive Medicine</em>, 2023; 33(1): 86–93.</span></li><li class="fx" data-n="13"><span>Le DB, <strong>Vu KD</strong>, Duong TTT, Nguyen HG, Ngo TK. "Percutaneous nephrolithotomy practice in Vietnam: a systematic scoping review." <em>Vietnam Medical Journal</em>, 2022; 515(1).</span></li><li class="fx" data-n="14"><span>Nguyen QD, Duong TTT, Nguyen HG, <strong>Vu KD</strong>, Nguyen TT, Le TTX, Nguyen NA, Pham TQ, Ta TKN, Nguyen TQ, Nguyen TLH. "Health of staff at centers for disease control in four provinces of Vietnam." <em>Vietnam Medical Journal</em>, 2022; 519(2): 206–210.</span></li><li class="fx" data-n="15"><span>Phan NH, <strong>Vu KD</strong>, Tran HML, Bui TT, Le AT. "Stress disorder and related factors among high school students in Hanoi during COVID-19 isolation." <em>Vietnam Medical Journal</em>, 2022; 519(2): 343–349.</span></li><li class="fx" data-n="16"><span>Do NK, Vu TT, <strong>Vu KD</strong>, Nguyen TTL, Le TTD, Le TT, Tran QB, Le TH. "Relationship between maternal care and overweight and obesity among children in Dong Anh district, Hanoi." <em>Vietnam Medical Journal</em>, 2020; 490(2): 4–7.</span></li><li class="fx" data-n="17"><span>Do NK, Vu TT, <strong>Vu KD</strong>, Trinh TMD, Tran QB. "Overweight, obesity and associated home factors among preschool children in Dong Anh district, Hanoi, 2019." <em>Vietnam Journal of Preventive Medicine</em>, 2020; 30(1): 88–94.</span></li><li class="fx" data-n="18"><span>Do NK, Vu TT, Trinh TMD, <strong>Vu KD</strong>, Nguyen TTL, Le TT, Tran QB, Le TH. "Nutritional care practices in the first 1,000 days and obesity among preschool children in Hoang Mai, Hanoi." <em>Journal of Medical Research (Tap chi Nghien cuu Y hoc)</em>, 2020; 126(2).</span></li></ol>
+  </div>
 </section>
-<section id="professional-associations" class="reveal"><h2>PROFESSIONAL ASSOCIATIONS</h2>
-<div class="entry reveal"><strong>Collaborator, Global Burden of Disease (GBD) Collaborator Network</strong><br><em>Institute for Health Metrics and Evaluation, Seattle, WA</em></div>
+<section class="slide" id="technology-and-language-skills">
+  <div class="inner">
+    <header class="head fx"><span class="num">07 / 09</span><h2>Skills</h2></header>
+    <div class="item fx"><div class="when">Statistical software</div><div class="what"><p>R (tidyverse, survey, ggplot2, Shiny), Stata, Python, SPSS</p></div></div><div class="item fx"><div class="when">Methods</div><div class="what"><p>population attributable fraction, survey-weighted analysis, multilevel models, propensity score matching, systematic review and meta-analysis, outbreak and cluster detection</p></div></div><div class="item fx"><div class="when">Data systems</div><div class="what"><p>REDCap, KoboToolbox, EpiData; HIV-INFO 4.0; UNAIDS GAM and PEPFAR MER indicator frameworks</p></div></div><div class="item fx"><div class="when">Languages</div><div class="what"><p>Vietnamese (native); English (professional working proficiency)</p></div></div>
+  </div>
 </section>
-<section id="references" class="reveal"><h2>REFERENCES</h2>
-<div class="entry reveal"><strong>Tung Thanh Pham, MD, MPH, MSc, PhD</strong><br>Assistant Professor of Epidemiology, Global Health, and Public Health, College of Health Sciences, VinUniversity, Hanoi, Vietnam<br>Research Associate, Department of Epidemiology, Harvard T.H. Chan School of Public Health, Boston, MA</div>
-<div class="entry reveal"><strong>Le Anh Tuan, MD, PhD</strong><br>Researcher, Center of Training and Research Management, National Institute of Hygiene and Epidemiology, Hanoi, Vietnam</div>
-<div class="entry reveal"><strong>Pham Quang Loc, MD, PhD</strong><br>Lecturer, Department of Epidemiology, School of Preventive Medicine and Public Health; Research Scientist, Center for Training and Research on Substance Abuse and HIV (CREATA), Hanoi Medical University, Hanoi, Vietnam</div>
-<p>Contact details for references are available upon request.</p>
+<section class="slide" id="professional-associations">
+  <div class="inner">
+    <header class="head fx"><span class="num">08 / 09</span><h2>Affiliations</h2></header>
+    <div class="item fx"><div class="when"></div><div class="what"><h3>Collaborator, Global Burden of Disease (GBD) Collaborator Network</h3><p class="org">Institute for Health Metrics and Evaluation, Seattle, WA</p></div></div>
+  </div>
 </section>
-</main>
-<footer>&copy; 2026 Kim-Duy Vu &middot; Last updated December 2026</footer>
+<section class="slide" id="references">
+  <div class="inner">
+    <header class="head fx"><span class="num">09 / 09</span><h2>References</h2></header>
+    <div class="item fx"><div class="when"></div><div class="what"><h3>Tung Thanh Pham, MD, MPH, MSc, PhD</h3><p class="org">Assistant Professor of Epidemiology, Global Health, and Public Health, College of Health Sciences, VinUniversity, Hanoi, Vietnam</p><p class="org">Research Associate, Department of Epidemiology, Harvard T.H. Chan School of Public Health, Boston, MA</p></div></div><div class="item fx"><div class="when"></div><div class="what"><h3>Le Anh Tuan, MD, PhD</h3><p class="org">Researcher, Center of Training and Research Management, National Institute of Hygiene and Epidemiology, Hanoi, Vietnam</p></div></div><div class="item fx"><div class="when"></div><div class="what"><h3>Pham Quang Loc, MD, PhD</h3><p class="org">Lecturer, Department of Epidemiology, School of Preventive Medicine and Public Health; Research Scientist, Center for Training and Research on Substance Abuse and HIV (CREATA), Hanoi Medical University, Hanoi, Vietnam</p></div></div><p class="note fx">Contact details for references are available upon request.</p>
+  </div>
+</section>
+<footer>&copy; 2026 Kim-Duy Vu</footer>
 <script>
 (function(){
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var els = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window) || reduce) { els.forEach(function(e){ e.classList.add('in'); }); }
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fx = document.querySelectorAll('.fx');
+  if (reduce || !('IntersectionObserver' in window)) fx.forEach(function(e){ e.classList.add('in'); });
   else {
-    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); }, {threshold:0.08});
-    els.forEach(function(e){ io.observe(e); });
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ var el=e.target;
+      var sib = Array.prototype.indexOf.call(el.parentNode.children, el);
+      el.style.transitionDelay = Math.min(sib, 6) * 70 + 'ms'; el.classList.add('in'); io.unobserve(el); } }); }, {threshold:.12});
+    fx.forEach(function(e){ io.observe(e); });
   }
-  document.querySelectorAll('[data-count]').forEach(function(el){
-    var end = +el.getAttribute('data-count');
-    if (reduce) { el.textContent = end; return; }
-    var t0 = null; function step(t){ if(!t0) t0=t; var p=Math.min((t-t0)/1400,1); el.textContent=Math.round(end*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); }
-    setTimeout(function(){ requestAnimationFrame(step); }, 500);
+  var dots = document.querySelectorAll('.dots a'), slides = document.querySelectorAll('.slide');
+  var so = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){
+    dots.forEach(function(d){ d.classList.toggle('on', d.getAttribute('href') === '#' + e.target.id); }); } }); }, {rootMargin:'-45% 0px -50% 0px'});
+  slides.forEach(function(s){ so.observe(s); });
+  document.addEventListener('keydown', function(e){
+    if (['ArrowDown','PageDown','ArrowUp','PageUp'].indexOf(e.key) < 0) return;
+    var y = window.scrollY + 2, list = Array.prototype.slice.call(slides), i = 0;
+    list.forEach(function(s, k){ if (s.offsetTop <= y) i = k; });
+    var next = (e.key === 'ArrowDown' || e.key === 'PageDown') ? list[Math.min(i+1, list.length-1)] : list[Math.max(i - (list[i].offsetTop < y - 10 ? 0 : 1), 0)];
+    if (next) { e.preventDefault(); next.scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); }
   });
-  var bar = document.querySelector('.progress'), links = document.querySelectorAll('nav a');
-  var secs = Array.prototype.map.call(links, function(a){ return document.querySelector(a.getAttribute('href')); });
-  window.addEventListener('scroll', function(){
-    var h = document.documentElement; bar.style.width = (h.scrollTop/(h.scrollHeight-h.clientHeight)*100) + '%';
-    var cur = 0; secs.forEach(function(s,i){ if (s && s.getBoundingClientRect().top < 120) cur = i; });
-    links.forEach(function(a,i){ a.classList.toggle('on', i===cur); });
-  }, {passive:true});
 })();
 </script>
 </body>
